@@ -1,0 +1,6 @@
+{
+  "name": "Motion v790 Music",
+  "description": "Reproductor de música inspirado en ZTE Movistar Motion v790 con conexión a Google Drive, enlaces URL, lectura de metadatos ID3 y listas compartibles de solo lectura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
